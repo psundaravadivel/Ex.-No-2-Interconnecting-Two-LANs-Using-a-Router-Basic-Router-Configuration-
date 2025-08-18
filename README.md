@@ -1,4 +1,4 @@
-# Date :
+# Date : 18-08-2025
 ## Ex.-No-2-Interconnecting-Two-LANs-Using-a-Router-Basic-Router-Configuration
 
 
@@ -53,8 +53,14 @@ Router(config-if)# no shutdown<br>
 ________________________________________
 # Output (Screenshots)
 •	Router CLI configuration<br>
+<img width="680" height="393" alt="Screenshot 2025-08-18 135517" src="https://github.com/user-attachments/assets/26747105-e24c-4c81-a2f4-3e40cc755f82" />
+
 •	IP configurations on PCs<br>
+<img width="1644" height="546" alt="Screenshot 2025-08-18 135330" src="https://github.com/user-attachments/assets/fc0185e6-bcb9-4e55-8742-e8d29b548814" />
+
 •	Successful ping between PC0 and PC1<br>
+<img width="1919" height="1078" alt="Screenshot 2025-08-18 135243" src="https://github.com/user-attachments/assets/b328b57d-1362-4b92-a49e-ff4fb771933c" />
+
 ________________________________________
 # Result
 Successfully configured a router to connect two LANs. Communication between PC0 and PC1 across different networks was tested and verified.
